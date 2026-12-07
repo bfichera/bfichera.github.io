@@ -30,6 +30,7 @@ I am broadly interested in studying novel phases of matter with time-resolved op
 ### Projects
 
 - [ShgPy](https://bfichera.github.io/shgpy/): Open source python package with a number of useful routines for analyzing SHG data. 
+- [xcs-code-stockpile](https://github.com/bfichera/xcs-code-stockpile) Correlative algorithms for analyzing time-resolved x-ray diffraction data, especially from the XCS beamline at LCLS.
 - [lmfit-slider](https://github.com/bfichera/lmfit-slider) / [sympy-slider](https://github.com/bfichera/sympy-slider): Tools for visualizing functions in [LMfit](https://github.com/lmfit/lmfit-py) and [SymPy](https://www.sympy.org/en/index.html).
 - [arxivscraper](https://github.com/bfichera/arxivscraper): Full text regex search of yesterday's arxiv/new
 

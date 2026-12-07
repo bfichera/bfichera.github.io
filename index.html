@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.10" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <meta name="keywords" content="Bryan T. Fichera" />
   <meta name="description" content="Bryan T. Fichera" />
@@ -11,10 +11,13 @@
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -84,6 +87,10 @@ time-resolved optical, x-ray, and electron scattering probes.</p>
 <li><a href="https://bfichera.github.io/shgpy/">ShgPy</a>: Open source
 python package with a number of useful routines for analyzing SHG
 data.</li>
+<li><a
+href="https://github.com/bfichera/xcs-code-stockpile">xcs-code-stockpile</a>
+Correlative algorithms for analyzing time-resolved x-ray diffraction
+data, especially from the XCS beamline at LCLS.</li>
 <li><a href="https://github.com/bfichera/lmfit-slider">lmfit-slider</a>
 / <a href="https://github.com/bfichera/sympy-slider">sympy-slider</a>:
 Tools for visualizing functions in <a
